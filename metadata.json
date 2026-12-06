@@ -1,0 +1,6 @@
+{
+  "name": "Alderbrook Nursery & Primary School",
+  "description": "Independent co-educational nursery and primary school for ages 3 to 11, uniting foundational literacy and numeracy with woodland outdoor learning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
